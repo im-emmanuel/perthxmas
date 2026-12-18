@@ -1,0 +1,40 @@
+body{
+	background-color:powderblue;
+	background-image:url("winterbg.jpg");
+	font-family: "Agrave Pro", cursive;
+	text-align:left;
+	
+	
+}
+
+h1, h3{
+	background-color:crimson;
+	color:white;
+}
+a{
+	font-size:18px;
+	color:crimson;
+}
+a:hover{
+	color:white;
+	background-color:mediumturquoise;
+}
+
+
+
+
+.top{
+	background-color:crimson;
+	
+}
+
+.bottom{
+	background-color:mediumturquoise;
+}
+
+.agrave-pro-<uniquifier> {
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
